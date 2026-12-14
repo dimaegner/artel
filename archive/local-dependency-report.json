@@ -1,0 +1,72 @@
+{
+  "created": "2026-12-14T05:09:37.150Z",
+  "htmlCount": 1008,
+  "cssCount": 16,
+  "removedScripts": 9057,
+  "removedFrames": 0,
+  "rewritten": 0,
+  "networkPolicy": "default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; form-action 'none'; base-uri 'self'",
+  "unavailableReferences": [
+    {
+      "url": "owl.video.play.png",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/owl.carousel.css"
+    },
+    {
+      "url": "../images/times.png",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/custom.css"
+    },
+    {
+      "url": "../images/estopbanner.jpg",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/custom.css"
+    },
+    {
+      "url": "../images/icmenu.png",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/custom.css"
+    },
+    {
+      "url": "../images/uzor.png",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/custom.css"
+    },
+    {
+      "url": "../images/gblock8img.jpg",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/custom.css"
+    },
+    {
+      "url": "../images/gblock9img.jpg",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/custom.css"
+    },
+    {
+      "url": "../images/taxi.png",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/custom.css"
+    },
+    {
+      "url": "../images/gblock5img.jpg",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/custom.css"
+    },
+    {
+      "url": "../images/phone2.png",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/custom.css"
+    },
+    {
+      "url": "../fonts/feathericons/feathericons.eot?-8is7zf",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/set1.css"
+    },
+    {
+      "url": "../fonts/feathericons/feathericons.eot?#iefix-8is7zf",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/set1.css"
+    },
+    {
+      "url": "../fonts/feathericons/feathericons.woff?-8is7zf",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/set1.css"
+    },
+    {
+      "url": "../fonts/feathericons/feathericons.svg?-8is7zf#feathericons",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/set1.css"
+    },
+    {
+      "url": "../fonts/feathericons/feathericons.ttf?-8is7zf",
+      "referrer": "https://arteltmn.ru/wp-content/themes/arteltmn/css/set1.css"
+    }
+  ],
+  "note": "Published pages can only load resources from their own GitHub Pages origin, data: or blob:. Analytics, CAPTCHA, WordPress submission scripts, emoji CDN and external frames are disabled. Original downloaded files remain unchanged in archive/original."
+}

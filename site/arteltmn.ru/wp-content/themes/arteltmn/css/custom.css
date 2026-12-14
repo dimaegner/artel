@@ -142,7 +142,7 @@ font-family: 'Ubuntu', sans-serif;
 	.estopbanner{
     width: 100%;
     height: 700px;		
-    background: url(../images/estopbanner.jpg) no-repeat;	
+    background: url("data:application/octet-stream;base64,") no-repeat;	
     background-size: cover;		
 	position: relative;
 border-bottom: 3px solid #ff00ff;		
@@ -184,7 +184,7 @@ padding: 0px;
 	.ctime{
     width: 81px;
     height: 77px;
-    background: url(../images/times.png) no-repeat;
+    background: url("data:application/octet-stream;base64,") no-repeat;
     float: left;
     margin-left: 40px;
     margin-top: 6px;
@@ -403,7 +403,7 @@ margin-left: 5px;
 }
 .navbar-nav > li {
 padding-right: 7px;
-    /* background: url(../images/icmenu.png) right 16px no-repeat; */
+    /* background: url("data:application/octet-stream;base64,") right 16px no-repeat; */
     /* padding-left: 7px; */
     margin-left: 0px;
     margin-right: 20px;
@@ -737,7 +737,7 @@ padding: 10px;
 .tuzor{
     width: 100%;
     height: 13px;
-    background: url(../images/uzor.png) center 0px no-repeat;	
+    background: url("data:application/octet-stream;base64,") center 0px no-repeat;	
 }
 .tuzor2 {
     margin-top: 15px;
@@ -834,7 +834,7 @@ background-size: cover;
 
 .gblock8img{
     width: 100%;
-    background: url(../images/gblock8img.jpg) center 0px no-repeat;	
+    background: url("data:application/octet-stream;base64,") center 0px no-repeat;	
 background-size: cover;		
 }
 .gblock8{
@@ -843,7 +843,7 @@ background-size: cover;
 
 .gblock10img{
     width: 100%;
-    background: url(../images/gblock9img.jpg) center 0px no-repeat;	
+    background: url("data:application/octet-stream;base64,") center 0px no-repeat;	
 background-size: cover;		
 }
 .gblock10{
@@ -932,7 +932,7 @@ a.zactell {
 }
 .taxi {
     height: 51px;
-    background: rgba(0,0,0,0.7) url(../images/taxi.png) 0 0px no-repeat;
+    background: rgba(0,0,0,0.7) url("data:application/octet-stream;base64,") 0 0px no-repeat;
     float: none;
     clear: both;
     width: 400px;
@@ -952,7 +952,7 @@ a.zactell {
 
 .gblock9img{
     width: 100%;
-    background: url(../images/gblock9img.jpg) center 0px no-repeat;	
+    background: url("data:application/octet-stream;base64,") center 0px no-repeat;	
 background-size: cover;		
 }
 .gblock9{
@@ -2138,7 +2138,7 @@ padding-bottom: 25px; text-transform: uppercase; padding-top: 20px;
 }
 
 .gblock5img{
-    background: url(../images/gblock5img.jpg) center 0px no-repeat;	
+    background: url("data:application/octet-stream;base64,") center 0px no-repeat;	
 background-size: cover;	
 }
 .gblock5{
@@ -2863,7 +2863,7 @@ max-width: 100%;
 .topb {
     width: 50px;
     height: 50px;
-    background: url(../images/phone2.png) no-repeat;
+    background: url("data:application/octet-stream;base64,") no-repeat;
 }	
 	
 	
@@ -3804,7 +3804,7 @@ float: none;
 	}
 	
 .estopbanner {
-    background: url(../images/estopbanner.jpg) center no-repeat;	
+    background: url("data:application/octet-stream;base64,") center no-repeat;	
     background-size: cover;	
 	}	
 	
