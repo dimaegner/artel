@@ -1,0 +1,31 @@
+{
+  "created": "2026-12-14T04:55:06.703Z",
+  "textFiles": 320,
+  "primaryPages": 320,
+  "primaryMissing": [],
+  "mediaReferences": 2157,
+  "mediaMissing": [],
+  "hashFailures": [],
+  "types": {
+    "text/html": 1013,
+    "image/jpeg": 2097,
+    "application/pdf": 2,
+    "image/png": 128,
+    "text/plain": 1,
+    "text/xml": 327,
+    "text/css": 16,
+    "application/x-javascript": 22,
+    "application/javascript": 5,
+    "image/x-icon": 1,
+    "text/javascript": 4,
+    "image/gif": 7,
+    "application/vnd.ms-fontobject": 2,
+    "application/font-woff2": 1,
+    "application/font-woff": 2,
+    "application/octet-stream": 2,
+    "image/svg+xml": 2,
+    "font/ttf": 4,
+    "application/rss+xml": 264,
+    "application/json": 659
+  }
+}
